@@ -22,7 +22,8 @@ Gizlilik politikası ve veri silme sayfası, Tengrova'nın `12 (0.1.12)` sürüm
 - Google Play satın almaları (Unity IAP).
 - Google Play Games girişi, sıralamaları ve bulut kaydı.
 - Sonuç paylaşma.
+- Google Firebase (Analytics, Crashlytics, Remote Config); yalnızca gizlilik onayı izin verince, reklam için kullanılmadan. Bu kısım, Firebase'li ilk sürümle (13 / 0.1.13) birlikte geçerli olur.
 
-Analiz (ör. Firebase) ya da başka bir veri hizmeti eklenmeden önce iki sayfa da güncellenmelidir. Site yalnızca yerel stil ve görsel kullanır; izleme betiği veya dış font yoktur.
+Başka bir veri hizmeti eklenmeden önce iki sayfa da güncellenmelidir. Site yalnızca yerel stil ve görsel kullanır; izleme betiği veya dış font yoktur.
 
 Oyun kaynak kodu ve imzalama dosyaları bu siteye konmaz.
