@@ -17,6 +17,12 @@ Adresler dağıtım bitince çalışır. Play Console'a girmeden önce gizlilik 
 
 ## Kapsam
 
-Gizlilik politikası; reklam, analiz, satın alma, hesap ve bulut kaydı olmayan Tengrova sürümünü anlatır. Bu tür bir hizmet eklenmeden önce metin güncellenmelidir. Site yalnızca yerel stil ve görsel kullanır; izleme betiği veya dış font yoktur.
+Gizlilik politikası ve veri silme sayfası, Tengrova'nın `12 (0.1.12)` sürümünü anlatır (30 Kasım 2026):
+- Ödüllü reklamlar ve savaş aralarındaki geçiş reklamları (Google AdMob).
+- Google Play satın almaları (Unity IAP).
+- Google Play Games girişi, sıralamaları ve bulut kaydı.
+- Sonuç paylaşma.
+
+Analiz (ör. Firebase) ya da başka bir veri hizmeti eklenmeden önce iki sayfa da güncellenmelidir. Site yalnızca yerel stil ve görsel kullanır; izleme betiği veya dış font yoktur.
 
 Oyun kaynak kodu ve imzalama dosyaları bu siteye konmaz.
